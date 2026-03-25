@@ -31,3 +31,7 @@ concord(["120600", "854690"], origin="HS", destination="NAICS", dest_digit=6)
 
 - 参数命名改成了 Python 风格，例如 `dest_digit`、`all_matches`、`ignore_case`。
 - 数据来自原始 R 包 `data/` 目录，并已转换为 Parquet 随包分发。
+
+## 详细使用说明
+
+见 [USAGE.md](USAGE.md)。

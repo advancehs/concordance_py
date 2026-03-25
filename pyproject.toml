@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "concordance_py"
+version = "0.1.0"
+description = "Python port of the concordance product-classification package under the concordance_py name"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [
+  {name = "Steven Liao"},
+  {name = "In Song Kim"},
+  {name = "Sayumi Miyano"},
+  {name = "Hao Zhang"}
+]
+dependencies = [
+  "pandas>=2.0.0",
+  "pyarrow>=14.0.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+concordance_py = ["data/*.parquet"]
